@@ -18,7 +18,7 @@ History Vision is free on the App Store for iPhone, iPad, Mac and Apple Watch: h
 
 Premium is optional: $2.99 a month, $3.99 for six months, $8.99 a year or $24.99 lifetime (US prices, checked against the App Store listing on December 13, 2026). Keep prices, catalogue counts (2,079 articles, 6,596 timeline events, 7,596 research sources) and legal links accurate when updating the site.
 
-Screenshots are the app's App Store screenshots (version 1.1.x).
+Screenshots are the app's App Store screenshots (version 1.1.x), shown in device frames on transparent backgrounds. The App Store badge is the official Apple badge used on apps-h3p.com.
 
 ## Rights
 
